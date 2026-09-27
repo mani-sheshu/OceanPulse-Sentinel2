@@ -1,0 +1,6 @@
+{
+  "name": "OceanPulse Sentinel - Marine Floating Material Intelligence",
+  "description": "Satellite-based floating debris intelligence, look-alike false positive discrimination, ocean drift trajectory modeling, and coastal response prioritization system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
